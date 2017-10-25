@@ -1,0 +1,1 @@
+This page compares the two frontend frameworks angular and vue.
