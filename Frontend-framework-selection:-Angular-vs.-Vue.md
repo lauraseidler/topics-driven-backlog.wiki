@@ -39,6 +39,14 @@ Form processing|	✔| - |
 Form validation|	✔| - |	 	 	 
 HTTP communication|	✔| - |	 	 
 
+## Ease of Integration (with Other Libraries)
+
+Angular 2
+> Not all libraries out there support TypeScript. As Angular heavily uses it, ...
+
+Vue
+> you are responsible for almost everything, and using other libraries is not an exception.  If you are using Webpack or a similar build tool, you can directly refer to libraries installed using NPM. I’ve found it to be a little bit of a hassle for Vue to use community plugins, especially when they contain user interface logic as well.
+
 **[resource two](https://www.sitepoint.com/choose-the-right-front-end-framework-for-your-company/)**
 -
 ## Flexibility
