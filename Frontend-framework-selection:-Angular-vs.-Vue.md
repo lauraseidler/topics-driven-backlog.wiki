@@ -1,8 +1,43 @@
 This page compares the two frontend frameworks angular and vue.
 
-**[resource one](https://mkdev.me/en/posts/rails-5-vue-js-how-to-stop-worrying-and-love-the-frontend)**
+**[resource one](https://www.toptal.com/javascript/choosing-best-front-end-framework)**
 -
-[...]
+## Documentation
+Angular 2 (+)
+> Almost any front-end oriented educational website will have an article or two about them, maybe even full video course or book.
+
+Vue (-)
+> Vue kind of hits the middle ground: It has good documentation and there are a few nice courses you can choose from.
+
+## Popularity
+
+
+________ |Stars on GitHub	 | Contributors on GitHub | Tagged questions on StackOverflow
+--- |--- | --- | ---
+Angular 2| 29,225 | 514 | 78,765
+
+________ | Stars on GitHub | Contributors on GitHub | Tagged questions on StackOverflow
+--- | --- | --- | ---
+Vue|71,897 |148 | 10,480 
+
+(27.10.2017)
+
+## Core Features
+
+Angular 2
+> is a feature-rich framework. It ships with a lot of modules like Ember, so you have a ton of tools at your disposal out of the box. However as **Angular is intended for large applications**, it promotes TypeScript, which might trigger some resistance before you give it a go.
+
+Vue
+> They are not really frameworks; they only represent the view layer of your application. It means all the other parts—HTTP communication, form validation, etc.—are up to you.
+
+
+__ |Angular 2 | Vue
+---|---|---
+View/Templating|	✔|	✔|
+Router|	✔|	✔|
+Form processing|	✔| - |	 	 
+Form validation|	✔| - |	 	 	 
+HTTP communication|	✔| - |	 	 
 
 **[resource two](https://www.sitepoint.com/choose-the-right-front-end-framework-for-your-company/)**
 -
@@ -33,3 +68,10 @@ Angular 2 (-)
 Vue (+)
 > add server rendering with plugins.
 
+## Maturity
+
+Angular 2 (-)
+> it is significantly different from version 1 and, for practical purposes, reached its first release in September 2016.
+
+Vue (+)
+> Vue was initially released in October 2015, it didn’t hit its stride until version 2 released in September 2016. 
