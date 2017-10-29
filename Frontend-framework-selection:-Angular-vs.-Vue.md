@@ -36,8 +36,8 @@ __ |Angular 2 | Vue
 View/Templating|	✔|	✔|
 Router|	✔|	✔|
 Form processing|	✔| - |	 	 
-Form validation|	✔| - |	 	 	 
-HTTP communication|	✔| - |	 	 
+Form validation|	✔| - (supported with vuelidate plugin) |	 	 	 
+HTTP communication|	✔| - (supported with vue-resource or axios plugin) |	 	 
 
 ## Ease of Integration (with Other Libraries)
 
