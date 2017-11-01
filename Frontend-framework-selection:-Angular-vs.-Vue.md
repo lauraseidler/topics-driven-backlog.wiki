@@ -24,14 +24,14 @@ Vue|71,897 |148 | 10,480
 
 ## Core Features
 
-Angular 2
+Angular 2 (-)
 > is a feature-rich framework. It ships with a lot of modules like Ember, so you have a ton of tools at your disposal out of the box. However as **Angular is intended for large applications**, it promotes TypeScript, which might trigger some resistance before you give it a go.
 
-Vue
+Vue (-)
 > They are not really frameworks; they only represent the view layer of your application. It means all the other parts—HTTP communication, form validation, etc.—are up to you.
 
 
-__ |Angular 2 | Vue
+__ |Angular 2 (+) | Vue (-)
 ---|---|---
 View/Templating|	✔|	✔|
 Router|	✔|	✔|
@@ -41,10 +41,10 @@ HTTP communication|	✔| - (supported with vue-resource or axios plugin) |
 
 ## Ease of Integration (with Other Libraries)
 
-Angular 2
+Angular 2 (/)
 > Not all libraries out there support TypeScript. As Angular heavily uses it, ...
 
-Vue
+Vue (/)
 > you are responsible for almost everything, and using other libraries is not an exception.  If you are using Webpack or a similar build tool, you can directly refer to libraries installed using NPM. I’ve found it to be a little bit of a hassle for Vue to use community plugins, especially when they contain user interface logic as well.
 
 **[resource two](https://www.sitepoint.com/choose-the-right-front-end-framework-for-your-company/)**
@@ -62,7 +62,7 @@ Vue (+)
 ## Light Weight
 > The byte-size of code sent to the client makes a big difference in browser performance, both for bandwidth and processor time.
 
-Angualar 2 (-)
+Angular 2 (-)
 >  is a remains a heavyweight pushing 143 KB (including RxJS for state management).
 
 Vue (+)
