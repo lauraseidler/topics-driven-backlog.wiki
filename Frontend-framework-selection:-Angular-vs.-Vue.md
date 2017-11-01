@@ -1,7 +1,7 @@
 This page compares the two frontend frameworks angular and vue.
 
-**[resource one](https://www.toptal.com/javascript/choosing-best-front-end-framework)**
--
+# [resource one](https://www.toptal.com/javascript/choosing-best-front-end-framework)
+
 ## Documentation
 Angular 2 (+)
 > Almost any front-end oriented educational website will have an article or two about them, maybe even full video course or book.
@@ -47,8 +47,8 @@ Angular 2 (/)
 Vue (/)
 > you are responsible for almost everything, and using other libraries is not an exception.  If you are using Webpack or a similar build tool, you can directly refer to libraries installed using NPM. I’ve found it to be a little bit of a hassle for Vue to use community plugins, especially when they contain user interface logic as well.
 
-**[resource two](https://www.sitepoint.com/choose-the-right-front-end-framework-for-your-company/)**
--
+# [resource two](https://www.sitepoint.com/choose-the-right-front-end-framework-for-your-company/)
+
 ## Flexibility
 
 Angular 2 (+)
