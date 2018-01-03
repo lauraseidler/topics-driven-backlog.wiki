@@ -7,7 +7,7 @@ For exploring them run: 'rake --tasks' you will get:
 > * rake db:seed
 > * rake db:seed:common
 > * rake db:seed:development
-> * rake db:seed:development:dev
+> * rake db:seed:development:base
 > * rake db:seed:dump
 > * rake db:seed:original
 > * rake db:seed:usability_tests
