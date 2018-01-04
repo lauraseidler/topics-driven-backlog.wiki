@@ -1,6 +1,6 @@
 **User Group**
 
-Bachelor students from an elective programming course by Prof. Kleinen.
+about 10 Bachelor students from an elective programming course by Prof. Kleinen.
 
 ***
 
