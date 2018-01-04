@@ -55,4 +55,22 @@ The own laptop (own working setup)
 * I want to edit the identifier by myself (was just using the identifier as a kind of polarization/sorting. Maybe sorting should get displayed by a numeric value)
 
 ***
+**Task 3**
+> Plane den nächsten Sprint (#6):
+> 1. füge die 3 Stories dem Sprint hinzu
+> 2. Priorisiere die Stories um, 
+> Story #1 soll die zweite werden
+> 3. entferne Story #2 aus dem Sprint und füge sie wieder dem Backlog hinzu.
+
+**Issues**
+* the arrows are not intuitive. I thought I can sort the stories with them. After using them, and discovering the behavior I actually liked it.
+* I cannot see where the Sprint begins and the Backlog ends. I would prefer a different background color or boxes. It seems to be one, but it should not be.
+* the arrow should be replaced by a Backlog symbol with the same color as the backlog, and the same with the sprint.
+* I was irritated by the headlines (Sprint planning, Backlog) because I was not able to differ.
+* I really like the arrows.
+* It should highlight the story which was just moved for a few seconds.
+* It should display the story in a box which is currently in the state of dragging.
+* I want to plan further sprints, also. And I want to edit the past sprints to correct mistakes.
+
+
 
