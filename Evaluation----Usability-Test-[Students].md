@@ -1,4 +1,4 @@
-**People**
+**User Group**
 
 Bachelor students from an elective programming course by Prof. Kleinen.
 
