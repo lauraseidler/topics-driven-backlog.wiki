@@ -36,9 +36,7 @@ The own laptop (own working setup)
 **Task 2**
 > Lege einen Backlog mit Stories an:
 > 1. Lege 3 Stories an
-> a. ‘#1 As a Student ….’
-> b. ‘#2 As a SGS ….’
-> c. ‘#3 As a Student ….’
+>( #1 As a Student …, #2 As a SGS …,#3 As a Student …)
 > 2. weise jeder Story Topics zu
 > 3. Priorisiere die Stories um, 
 > die Story #3 soll die erste werden.
