@@ -20,5 +20,6 @@
 | :create | Membership | ```course.enrollment(true)``` |```project.users << current_user``` |
 | :update | Membership | ```users.include(current_user) OR course.enrollment(true)``` |------ |
 | :read | Membership | ```project.course.instructors.include(current_user)``` |------ |
-| :manage | Instructors | ```course.instructors.include(current_user)``` |------ |
-| :delete | Instructors | ```course.instructors.include(current_user) AND instructor_to_delete !== current_user AND Course.instructors.size >= 1``` |------ |
+| :manage | Instructor | ```course.instructors.include(current_user)``` |------ |
+| :create | Instructor | ```course.instructors.include(current_user)``` |``` if instructor_to_add != InstanceOf(User) -> course.instructors << User.create!(email: instructor_to_add) else (course.instructors << instructor_to_add)``` |
+| :delete | Instructor | ```course.instructors.include(current_user) AND instructor_to_delete !== current_user AND Course.instructors.size >= 1``` |------ |
